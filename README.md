@@ -37,9 +37,9 @@ I explore these questions through mixed-reality medical simulation, multimodal s
 
 ## Open-source engineering
 
-As of August 2026, I have **15 merged pull requests in public open-source projects outside coursework**. Selected work includes:
+As of August 2026, I have **20 merged pull requests in public open-source projects outside coursework**. Selected work includes:
 
-- **[TestSprite CLI](https://github.com/search?q=is%3Apr+author%3AJerryNee+is%3Amerged+repo%3ATestSprite%2Ftestsprite-cli&type=pullrequests):** 12 merged fixes across authentication, timeout handling, validation order, dry-run safety, pagination, and CLI guidance.
+- **[TestSprite CLI](https://github.com/search?q=is%3Apr+author%3AJerryNee+is%3Amerged+repo%3ATestSprite%2Ftestsprite-cli&type=pullrequests):** 13 merged fixes across authentication, timeout handling, validation order, dry-run safety, pagination, and CLI guidance.
 - **[Obsidian Second Brain #175](https://github.com/eugeniughelbur/obsidian-second-brain/pull/175)** and **[#176](https://github.com/eugeniughelbur/obsidian-second-brain/pull/176):** a reliable reindex command and Simplified Chinese trigger phrases.
 - **[Collective AI Tools #281](https://github.com/Hyraze/collective-ai-tools/pull/281):** preserved compact-card navigation affordances on touch devices.
 
