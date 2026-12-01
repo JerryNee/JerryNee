@@ -6,7 +6,7 @@ I build and study intelligent systems for people learning physical, high-stakes 
 
 I am completing a B.S. in Statistics & Computer Science at the University of Illinois Urbana-Champaign (expected December 2026; UIUC GPA: 4.00/4.00). At Carle Illinois College of Medicine, I develop mixed-reality and AI systems for procedural medical training. My work spans research prototypes and human-subject evaluation through production-minded Swift, Python, and web systems.
 
-[Portfolio](https://the-room.vercel.app) | [LinkedIn](https://www.linkedin.com/in/jianwei-ni-984134139/) | [Email](mailto:nijianweijerry@gmail.com) | [All merged pull requests](https://github.com/search?q=is%3Apr+author%3AJerryNee+is%3Amerged&type=pullrequests)
+[Portfolio](https://jerrynee.vercel.app) | [LinkedIn](https://www.linkedin.com/in/jianwei-ni-984134139/) | [Email](mailto:nijianweijerry@gmail.com) | [All merged pull requests](https://github.com/search?q=is%3Apr+author%3AJerryNee+is%3Amerged&type=pullrequests)
 
 ## Research direction
 
@@ -33,7 +33,7 @@ I explore these questions through mixed-reality medical simulation, multimodal s
 | **[Lumbera](https://github.com/JerryNee/Lumbera)** | Apple Swift Student Challenge Winner (2026). An independently designed iPad environment for anatomy learning, procedural guidance, and spatial rehearsal before supervised lumbar-puncture practice. | Swift, SwiftUI, SceneKit, AI agents |
 | **[ImpactLint](https://github.com/JerryNee/ImpactLint)** / **[Live demo](https://impactlint.vercel.app)** | Reviews warehouse schema changes against DataHub metadata, traces downstream impact, and generates evidence-backed migration artifacts. A measured live run reduced guarded reasoning context by 67.6%. | Python, FastAPI, React, DataHub MCP, SQLGlot |
 | **[StudyCast](https://github.com/JerryNee/StudyCast)** | A macOS capture desk that runs multiple AirPlay receiver stations for research sessions, teaching labs, and demos, with local previews and per-station recordings. | SwiftUI, GStreamer, FFmpeg, UxPlay |
-| **[Jerry's Room](https://github.com/JerryNee/the-room)** / **[Live site](https://the-room.vercel.app)** | An interactive Three.js room whose monitor runs a working React desktop, combining real-time 3D graphics with a usable portfolio interface. | TypeScript, React, Three.js, Framer Motion |
+| **[Jerry's Room](https://github.com/JerryNee/the-room)** / **[Live site](https://jerrynee.vercel.app)** | An interactive Three.js room whose monitor runs a working React desktop, combining real-time 3D graphics with a usable portfolio interface. | TypeScript, React, Three.js, Framer Motion |
 
 ## Open-source engineering
 
