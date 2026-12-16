@@ -8,6 +8,17 @@ I am completing a B.S. in Statistics & Computer Science at the University of Ill
 
 [Portfolio](https://jerrynee.vercel.app) | [LinkedIn](https://www.linkedin.com/in/jianwei-ni-984134139/) | [Email](mailto:nijianweijerry@gmail.com) | [All merged pull requests](https://github.com/search?q=is%3Apr+author%3AJerryNee+is%3Amerged&type=pullrequests)
 
+<!-- token-tracker:start -->
+<a href="https://github.com/JerryNee/token-tracker">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JerryNee/token-tracker/main/assets/usage-compact-dark.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/JerryNee/token-tracker/main/assets/usage-compact.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JerryNee/token-tracker/main/assets/usage-dark.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/JerryNee/token-tracker/main/assets/usage.svg" alt="My AI coding activity by week across computers, including cache reads. Open Token Tracker for the full breakdown.">
+</picture>
+</a>
+<!-- token-tracker:end -->
+
 ## Research direction
 
 My current questions sit at the intersection of human-computer interaction, AI, and extended reality:
@@ -34,6 +45,7 @@ I explore these questions through mixed-reality medical simulation, multimodal s
 | **[ImpactLint](https://github.com/JerryNee/ImpactLint)** / **[Live demo](https://impactlint.vercel.app)** | Reviews warehouse schema changes against DataHub metadata, traces downstream impact, and generates evidence-backed migration artifacts. A measured live run reduced guarded reasoning context by 67.6%. | Python, FastAPI, React, DataHub MCP, SQLGlot |
 | **[StudyCast](https://github.com/JerryNee/StudyCast)** | A macOS capture desk that runs multiple AirPlay receiver stations for research sessions, teaching labs, and demos, with local previews and per-station recordings. | SwiftUI, GStreamer, FFmpeg, UxPlay |
 | **[Jerry's Room](https://github.com/JerryNee/the-room)** / **[Live site](https://jerrynee.vercel.app)** | An interactive Three.js room whose monitor runs a working React desktop, combining real-time 3D graphics with a usable portfolio interface. | TypeScript, React, Three.js, Framer Motion |
+| **[Token Tracker](https://github.com/JerryNee/token-tracker)** / **[Live dashboard](https://jerrynee.github.io/token-tracker/)** | Measures my AI coding activity across computers. It filters out replayed usage events and generates the weekly chart on this profile. | Python, GitHub Actions, SVG |
 
 ## Open-source engineering
 
